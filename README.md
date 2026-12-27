@@ -1,6 +1,7 @@
 # Spline-MHE
 [![](https://img.shields.io/badge/MATLAB-R2024a-blue)](https://www.mathworks.com/products/matlab.html)
 ![](https://img.shields.io/badge/DOI-Paperlink-orange)
+[![GitHub Wiki](https://img.shields.io/badge/GitHub-Wiki-181717?logo=github)](https://github.com/ESCL-at-UTD/Spline-MHE/wiki/1.-Spline%E2%80%90MHE)
 ![](Spline-MHE/docs/VanderPol_animation.gif)
 ![](Spline-MHE/docs/Lorenz_animation.gif)
 
