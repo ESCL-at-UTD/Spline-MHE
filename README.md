@@ -20,3 +20,7 @@ where:
 
 # Installation
 `Spline-MHE` uses [`CasADi`](https://web.casadi.org/get/) for construction of NLP Hessian and Jacobian matrices and [`IPOPT`](https://www.mathworks.com/matlabcentral/fileexchange/53040-ebertolazzi-mexipopt?s_tid=FX_rc2_behav) for MATLAB to solve the NLP using interior-point optimization. Running the examples automatically adds all necessary support functions to your MATLAB path.
+
+
+# License
+The `Spline-MHE` code is distributed under the [GNU General Public License (GPL)](https://github.com/ESCL-at-UTD/Spline-MHE/blob/main/LICENSE). The `Spline-MHE` paper must be cited when used in published work. This code is distributed without any warranty and, therefore, the user is responsible for assessing the correctness of the software.
