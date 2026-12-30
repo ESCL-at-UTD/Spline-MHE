@@ -12,6 +12,7 @@
 ```
 where:
 * $x(t)\in \mathbb{R}^{n_{x}}$ is the $n_{x}$ dimensional state vector,
+* $u(t)\in \mathbb{R}^{n_{u}}$ is the $n_{u}$ dimensional input vector,
 * $y(t)\in \mathbb{R}^{n_{y}}$ is the $n_{y}$ dimensional output vector, and
 * $\theta \in \mathbb{R}^{n_{\theta }}$ is the $n_{\theta}$ dimensional model parameter vector.
 
